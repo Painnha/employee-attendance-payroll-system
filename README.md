@@ -112,10 +112,10 @@ Nhom3_PTUD/
 ![CapNhatHopDong](docs/images/capnhathopdong.png)
 
 ## 👥 Nhóm phát triển
-- Nhóm 3 - PTUD
+- Nguyễn Trí Phong
 
 ## 📝 License
 Mã nguồn mở cho mục đích học tập
 
 ## 🔧 Hỗ trợ
-Liên hệ: [email hoặc thông tin liên hệ]
+Liên hệ: triphong2002@gmail.com
