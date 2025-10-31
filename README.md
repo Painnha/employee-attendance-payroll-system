@@ -90,7 +90,26 @@ Nhom3_PTUD/
 ```
 
 ## 📸 Screenshots
-(Thêm screenshots tại đây)
+
+### Trang chủ / Dashboard
+![Homepage](docs/images/homepage.png)
+
+### Đăng nhập
+![DangNhap](docs/images/dangnhap.png)
+
+### Quản lý Nhân viên Hành chính
+- **Cập nhật Nhân viên Hành chính**
+![CapNhatNVHC](docs/images/capnhatnvhc.png)
+
+- **Chấm công Nhân viên Hành chính**
+![ChamCongNVHC](docs/images/chamcongnvhc.png)
+
+- **Lương Nhân viên Hành chính**
+![LuongNVHC](docs/images/luongnvhc.png)
+
+### Quản lý Hợp đồng
+- **Cập nhật Hợp đồng**
+![CapNhatHopDong](docs/images/capnhathopdong.png)
 
 ## 👥 Nhóm phát triển
 - Nhóm 3 - PTUD
