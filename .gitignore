@@ -1,0 +1,36 @@
+# Compiled class files
+*.class
+
+# NetBeans
+nbproject/private/
+build/
+dist/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Log files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Java
+*.jar
+!src/libs/*.jar
+
+# Backup files
+*~
+
+# Compiled Java files
+classes/
+
+# SQL backup files
+*.sql.bak
